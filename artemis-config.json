@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "clientId": "1579633000470282405",
+  "guildId": "1579620528589643888",
+  "roles": {
+    "free": "1579623997728100352",
+    "premium": "1579622169002909726",
+    "ultimate": "1579662214628114512",
+    "developer": "1579627640979980299",
+    "owner": "1579622159427571782",
+    "valid": true
+  },
+  "owners": [
+    "1112861201324585091"
+  ],
+  "permissions": {
+    "features": {},
+    "tweaks": {},
+    "games": {}
+  },
+  "blocked": [],
+  "announcement": "",
+  "maintenance": false,
+  "maintenanceText": "",
+  "ready": true
+}
