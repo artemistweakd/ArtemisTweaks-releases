@@ -1,11 +1,12 @@
 {
-  "version": 1,
+  "version": 2,
   "clientId": "1579633000470282405",
   "guildId": "1579620528589643888",
   "roles": {
     "free": "1579623997728100352",
     "premium": "1579622169002909726",
     "ultimate": "1579662214628114512",
+    "tester": "",
     "developer": "1579627640979980299",
     "owner": "1579622159427571782",
     "valid": true
@@ -14,6 +15,7 @@
     "1112861201324585091"
   ],
   "permissions": {
+    "pages": {},
     "features": {},
     "tweaks": {},
     "games": {}
@@ -22,5 +24,8 @@
   "announcement": "",
   "maintenance": false,
   "maintenanceText": "",
+  "premiumUrl": "https://icontweaks.mysellauth.com/product/icon-tweaks-premium-lifetime",
+  "ultimateUrl": "https://icontweaks.mysellauth.com/product/icon-tweaks-free-version",
+  "inviteUrl": "",
   "ready": true
 }
