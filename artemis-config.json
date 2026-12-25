@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "clientId": "1579633000470282405",
   "guildId": "1579620528589643888",
   "roles": {
@@ -16,7 +16,9 @@
   ],
   "permissions": {
     "pages": {},
-    "tweaks": {},
+    "tweaks": {
+      "power-plan": "Ultimate"
+    },
     "off": [],
     "features": {},
     "games": {}
