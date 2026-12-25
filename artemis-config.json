@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "clientId": "1579633000470282405",
   "guildId": "1579620528589643888",
   "roles": {
@@ -16,11 +16,14 @@
   ],
   "permissions": {
     "pages": {},
-    "features": {},
     "tweaks": {},
+    "off": [],
+    "features": {},
     "games": {}
   },
-  "blocked": [],
+  "blocked": [
+    "1061151352866213898"
+  ],
   "announcement": "",
   "maintenance": false,
   "maintenanceText": "",
@@ -29,5 +32,20 @@
   "inviteUrl": "",
   "zeroDelayRole": "1585849656687075368",
   "zeroDelayUrl": "https://icontweaks.mysellauth.com/product/artemis-tweaks-premium-copy",
+  "blockedNames": {},
+  "gifts": [],
+  "eventName": "",
+  "eventTier": "",
+  "eventFrom": "",
+  "eventUntil": "",
+  "announcementTitle": "",
+  "announcementButton": "",
+  "announcementUrl": "",
+  "announcementUntil": "",
+  "announcementFor": "",
+  "minVersion": "",
+  "layout": "",
+  "noIntro": false,
+  "hideAssistant": false,
   "ready": true
 }
