@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "clientId": "1579633000470282405",
   "guildId": "1579620528589643888",
   "roles": {
@@ -45,8 +45,8 @@
   "announcementUrl": "",
   "announcementUntil": "",
   "announcementFor": "",
-  "minVersion": "",
-  "layout": "",
+  "minVersion": "2.3.1",
+  "layout": "Advanced",
   "noIntro": false,
   "hideAssistant": false,
   "ready": true
