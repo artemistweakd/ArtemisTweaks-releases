@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "clientId": "1579633000470282405",
   "guildId": "1579620528589643888",
   "roles": {
@@ -27,5 +27,7 @@
   "premiumUrl": "https://icontweaks.mysellauth.com/product/icon-tweaks-premium-lifetime",
   "ultimateUrl": "https://icontweaks.mysellauth.com/product/icon-tweaks-free-version",
   "inviteUrl": "",
+  "zeroDelayRole": "1585849656687075368",
+  "zeroDelayUrl": "https://icontweaks.mysellauth.com/product/artemis-tweaks-premium-copy",
   "ready": true
 }
