@@ -1,5 +1,5 @@
 {
-  "version": 11,
+  "version": 12,
   "clientId": "1579633000470282405",
   "guildId": "1579620528589643888",
   "roles": {
@@ -17,7 +17,7 @@
   ],
   "permissions": {
     "pages": {
-      "Ping": "Free"
+      "Macro": "Free"
     },
     "tweaks": {
       "power-plan": "Ultimate"
